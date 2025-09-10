@@ -1,0 +1,7 @@
+C:\Users\lengyelcs\source\repos\OOP Alapok\OOP Alapok\bin\Debug\OOP Alapok.exe.config
+C:\Users\lengyelcs\source\repos\OOP Alapok\OOP Alapok\bin\Debug\OOP Alapok.exe
+C:\Users\lengyelcs\source\repos\OOP Alapok\OOP Alapok\bin\Debug\OOP Alapok.pdb
+C:\Users\lengyelcs\source\repos\OOP Alapok\OOP Alapok\obj\Debug\OOP Alapok.csproj.AssemblyReference.cache
+C:\Users\lengyelcs\source\repos\OOP Alapok\OOP Alapok\obj\Debug\OOP Alapok.csproj.CoreCompileInputs.cache
+C:\Users\lengyelcs\source\repos\OOP Alapok\OOP Alapok\obj\Debug\OOP Alapok.exe
+C:\Users\lengyelcs\source\repos\OOP Alapok\OOP Alapok\obj\Debug\OOP Alapok.pdb
